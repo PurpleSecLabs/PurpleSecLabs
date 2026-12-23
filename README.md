@@ -21,9 +21,9 @@ PurpleSec Labs is a cyber security research lab. Red finds the way in, blue lear
 
 | Advisory | Severity | Published |
 |:--|:--|:--|
+| [**LAUNDRY BEAR:** Russian espionage through Zimbra webmail](https://www.purpleseclabs.com/#ti-2026-006) | <img src="assets/sev-high.png" height="22" alt="High"> | 23 Dec 2026 |
 | [**Java4Shell:** critical Java flaw with attack attempts under way](https://www.purpleseclabs.com/#ti-2026-005) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 23 Dec 2026 |
 | [**ARMORY CASTLE:** espionage through a VMware vCenter zero-day](https://www.purpleseclabs.com/#ti-2026-004) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 23 Dec 2026 |
-| [**MuddyWater:** Iranian espionage group active in the Middle East](https://www.purpleseclabs.com/#ti-2026-003) | <img src="assets/sev-high.png" height="22" alt="High"> | 23 Dec 2026 |
 
 Each advisory includes indicators you can copy, detection rules and a list of what to do first. **[See all advisories&nbsp;→](https://www.purpleseclabs.com/#advisories)**
 
