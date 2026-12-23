@@ -21,9 +21,9 @@ PurpleSec Labs is a cyber security research lab. Red finds the way in, blue lear
 
 | Advisory | Severity | Published |
 |:--|:--|:--|
+| [**BeyondTrust remote access:** critical flaw used for ransomware](https://www.purpleseclabs.com/#ti-2026-010) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 23 Dec 2026 |
 | [**Barracuda email gateway:** critical flaw used to take full control](https://www.purpleseclabs.com/#ti-2026-009) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 23 Dec 2026 |
 | [**SharePoint under attack:** CVE-2026-58644 and stolen machine keys](https://www.purpleseclabs.com/#ti-2026-008) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 23 Dec 2026 |
-| [**Apple CoreGraphics zero-day:** targeted attacks on iPhone users](https://www.purpleseclabs.com/#ti-2026-007) | <img src="assets/sev-high.png" height="22" alt="High"> | 23 Dec 2026 |
 
 Each advisory includes indicators you can copy, detection rules and a list of what to do first. **[See all advisories&nbsp;→](https://www.purpleseclabs.com/#advisories)**
 
