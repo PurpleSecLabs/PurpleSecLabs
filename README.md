@@ -21,9 +21,9 @@ PurpleSec Labs is a cyber security research lab. Red finds the way in, blue lear
 
 | Advisory | Severity | Published |
 |:--|:--|:--|
+| [**Rogers data breach:** customer contact details exposed (breach note)](https://www.purpleseclabs.com/#ti-2026-019) | <img src="assets/sev-medium.png" height="22" alt="Medium"> | 29 Dec 2026 |
 | [**PaperCut NG/MF:** seven print-server flaws fixed after targeted attacks](https://www.purpleseclabs.com/#ti-2026-018) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 29 Dec 2026 |
 | [**RSA Authentication Manager:** code execution in the SecurID provisioning service](https://www.purpleseclabs.com/#ti-2026-017) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 29 Dec 2026 |
-| [**Citrix Endpoint Management:** cloud breach through an old Apache Axis flaw](https://www.purpleseclabs.com/#ti-2026-016) | <img src="assets/sev-critical.png" height="22" alt="Critical"> | 29 Dec 2026 |
 
 Each advisory includes indicators you can copy, detection rules and a list of what to do first. **[See all advisories&nbsp;→](https://www.purpleseclabs.com/#advisories)**
 
